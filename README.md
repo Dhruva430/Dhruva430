@@ -9,7 +9,7 @@ from **0 → 1**.
 
 - 🌍  Based in India · remote-first
 - 🖥️  Portfolio: [dhruvakushwaha.in](https://dhruvakushwaha.in)
-- 🧠  Currently learning **Rust** and going deeper on distributed systems
+- 🧠  Currently learning going deeper on distributed systems
 - 🤝  Open to collaborating on full-stack / backend projects
 - ⚡  I share what I learn on my blog and [YouTube](https://www.youtube.com/@seekhdev)
 - ✉️  [rdhruva12345@gmail.com](mailto:rdhruva12345@gmail.com)
