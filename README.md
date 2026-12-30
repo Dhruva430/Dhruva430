@@ -11,7 +11,7 @@ from **0 → 1**.
 - 🖥️  Portfolio: [dhruvakushwaha.in](https://dhruvakushwaha.in)
 - 🧠  Currently learning going deeper on distributed systems
 - 🤝  Open to collaborating on full-stack / backend projects
-- ⚡  I share what I learn on my blog and [YouTube](https://www.youtube.com/@seekhdev)
+- ⚡  I share what I learn on my blog and Youtube.
 - ✉️  [rdhruva12345@gmail.com](mailto:rdhruva12345@gmail.com)
 
 ---
